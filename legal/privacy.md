@@ -1,6 +1,6 @@
 # Stecho — Privacy Policy
 
-_Last updated: 20 November 2026_
+_Last updated: 29 November 2026_
 
 Stecho is an iOS app and iMessage extension that hides a voice note,
 a text or a location inside an ordinary photo using on-device
@@ -13,7 +13,8 @@ Stecho does and does not collect.
   **no advertising**, **no third-party tracking SDKs**.
 - Everything you create — voice notes, text, carrier photos,
   passwords — stays on your device.
-- Stecho makes **no outbound network requests** of its own.
+- Apart from App Store purchases, Stecho reaches the network only for
+  maps, and only after you tap (see below).
 
 ## Data we collect
 
@@ -40,21 +41,53 @@ stay in this device's Keychain, where no other app can read them.
 
 ## Outbound network requests
 
-**None initiated by Stecho.** Stecho does not call any server, does
-not refresh any catalog, does not phone home for any feature. The
-encoded JPEG you send leaves the device only through Apple's iMessage
-attachment pipeline, which is operated by Apple and outside Stecho's
-control.
+**Stecho has no server and sends nothing on its own.** The photo you
+send leaves your device only through Apple's iMessage service, which
+Apple operates. Stecho never uploads your voice notes, texts or photos
+anywhere.
 
-Stecho never uploads your voice notes, text, photos, location, or any
-other user-generated content to any server.
+Apart from purchases (see Purchases), a few things reach the network.
+Each happens only after you tap, and each goes to the service named
+here, never to Stecho:
+
+- **A link you tap** (the Terms of Use, this Privacy Policy, the
+  website, the specification) opens in Safari.
+- **Pick on Map**, when you attach a place: Stecho first asks, as it
+  does before showing a map; "Always show maps" there also covers the
+  maps in messages you read. Once you agree, Apple Maps loads the map
+  you look at, and what you type in its search goes to Apple as you
+  type. Its "My location" button shows where you are while the map is
+  open.
+- **Current Location**, when you attach a place: iOS asks your
+  permission the first time, then gives Stecho your position once.
+  Stecho writes it into your hidden message as coordinates and keeps
+  no other copy.
+- **Show map**, when you read a hidden message that has a place:
+  Stecho asks Apple Maps for a picture of about one kilometre around
+  it. Until you agree, nothing is requested, unless you chose "Always
+  show maps" on either question or turned on "Show maps without
+  asking" in Settings.
+- **A tap on a map that is shown** opens it in a browser sheet: Apple
+  Maps' website for a place written as coordinates, or the sender's
+  own map link (Google Maps, for example) if the message carried one.
+  That site then receives the request, from your IP address.
+- **Coordinates in a hidden message**, when you tap them: they are a
+  link, and a tap opens Apple Maps' website in a browser sheet,
+  without the "Show map" question.
+
+Apple sees these map requests from your IP address, as it does for any
+app that shows a map. To keep a place away from Apple, leave "Show
+maps without asking" off, answer Cancel when Stecho asks, and do not
+tap the coordinates.
 
 ## Location
 
-Stecho requests location access only when you tap the location button
-inside the iMessage extension. The coordinates are embedded as part of
-the hidden message inside the photo you are about to send. If you deny
-the permission, every other Stecho feature continues to work.
+The Messages extension asks for location access ("While Using the
+App") only when you choose Current Location, or "My location" on the
+map, to attach a place. Stecho puts the position into the hidden
+message you are writing and sends it nowhere itself; it leaves your
+device only inside the photo you send. The app itself never asks for
+location. If you deny access, you can still pick a place on the map.
 
 ## Camera and Photos library
 
