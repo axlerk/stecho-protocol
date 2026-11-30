@@ -1,6 +1,6 @@
 # Stecho — Privacy Policy
 
-_Last updated: 29 November 2026_
+_Last updated: 30 November 2026_
 
 Stecho is an iOS app and iMessage extension that hides a voice note,
 a text or a location inside an ordinary photo using on-device
@@ -64,21 +64,24 @@ here, never to Stecho:
   no other copy.
 - **Show map**, when you read a hidden message that has a place:
   Stecho asks Apple Maps for a picture of about one kilometre around
-  it. Until you agree, nothing is requested, unless you chose "Always
-  show maps" on either question or turned on "Show maps without
-  asking" in Settings.
-- **A tap on a map that is shown** opens it in a browser sheet: Apple
-  Maps' website for a place written as coordinates, or the sender's
-  own map link (Google Maps, for example) if the message carried one.
-  That site then receives the request, from your IP address.
-- **Coordinates in a hidden message**, when you tap them: they are a
-  link, and a tap opens Apple Maps' website in a browser sheet,
-  without the "Show map" question.
+  it. Tapping the coordinates in the hidden message asks the same
+  question. Until you agree, nothing is requested, unless you chose
+  "Always show maps" on either question or turned on "Show maps
+  without asking" in Settings. A map link from Apple Maps, Google
+  Maps, Yandex Maps or Waze stays plain text; if it carries
+  coordinates it gets the same card.
+- **Open in Maps**, a button under the map once it is shown: Stecho
+  opens for a moment and passes the place's coordinates to the Maps
+  app, never the address of a link from another map site.
+
+Any other web address inside a hidden message stays plain text and
+opens nothing.
 
 Apple sees these map requests from your IP address, as it does for any
 app that shows a map. To keep a place away from Apple, leave "Show
-maps without asking" off, answer Cancel when Stecho asks, and do not
-tap the coordinates.
+maps without asking" off and answer Cancel when Stecho asks. Copy, on
+the same card, puts the coordinates on this device's pasteboard and
+sends nothing.
 
 ## Location
 
