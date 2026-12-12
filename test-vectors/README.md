@@ -70,12 +70,16 @@ shipping decoder reads them as "no payload".
 The other direction: carriers made by the Swift encoder
 (`JUNIWARModeV2.encode`, the app's engine), with their own
 `swift-v2/manifest.json` in the same schema, for the Python decoder.
-Emitted by `StechoTests/SwiftV2VectorEmitterTests.swift`
-(`TEST_RUNNER_EMIT_V2_VECTORS=<dir> scripts/test.sh
--only-testing:StechoTests/SwiftV2VectorEmitterTests`) on synthetic
+Emitted by `SwiftV2VectorEmitterTests.swift`, which ran in the app's
+`StechoTests` on the iOS simulator when these files were made, on synthetic
 carriers: J-UNIWARD on ImageIO / UIImage q0.85 JPEGs (one with partial
 MCUs, one grayscale) and SI-UNIWARD on `SideInformedEncoder`'s own
-quantisation (the send path), both modes, rungs 1–5.
+quantisation (the send path), both modes, rungs 1–5. Since 2026-12-11 the
+test is part of the Swift engine package (`engine/Tests/StechoEngineTests/`
+in the app's repository) and runs on macOS with
+`EMIT_V2_VECTORS=<dir> swift test --filter SwiftV2VectorEmitterTests`; its
+photo covers are drawn with Core Graphics there, so a new run gives
+different carriers from the committed ones.
 
 ```bash
 cd ../reference/python

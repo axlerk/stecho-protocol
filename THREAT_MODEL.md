@@ -327,7 +327,8 @@ not iMessage.
   you to paste. That copy stays on this phone (Universal Clipboard does not
   relay it) and expires after two minutes; until then other apps on the
   phone can read it. In the latest TestFlight build (2026-11-10) it does not
-  expire yet. "Paste instead of drag" uses Messages' own Copy, which Stecho
+  expire yet. Reading by Paste in the ••• menu starts with Messages' own
+  Copy, which Stecho
   does not control: that copy can reach your other devices through Universal
   Clipboard† and stays until something replaces it. Dragging never touches
   the pasteboard.

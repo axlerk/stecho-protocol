@@ -35,7 +35,7 @@ import Foundation
 /// 256×256 case takes ~few seconds. Phase C2.1 will optimise the hot
 /// inner loops with Accelerate / vDSP; not implemented yet because we
 /// want a verified-correct baseline first.
-public enum JUNIWARDCost {
+@_spi(Internals) public enum JUNIWARDCost {
 
     // MARK: - Frozen parameters
 
